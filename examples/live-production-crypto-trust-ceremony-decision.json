@@ -1,0 +1,64 @@
+{
+  "schema": "ProductionCryptoTrustCeremonyLiveDecision/1",
+  "decision": "BLOCK",
+  "production_crypto_provider": "NOT_VERIFIED_FOR_PRODUCTION",
+  "trust_ceremony_evidence": "MISSING",
+  "production_certificate_chain": "NOT_VERIFIED",
+  "production_revocation": "NOT_VERIFIED",
+  "production_tsa": "NOT_VERIFIED",
+  "independent_monitor_identity": "NOT_VERIFIED",
+  "production_evidence_acceptance": {
+    "accepted": false,
+    "decision": "BLOCK",
+    "production_assurance": false,
+    "errors": [
+      "INDEPENDENT_REVIEW_MISSING",
+      "SOURCE_PROVENANCE_NOT_VERIFIABLE",
+      "CRYPTOGRAPHIC_EVIDENCE_NOT_VERIFIED",
+      "CUSTODY_RECORD_MISSING",
+      "FINGERPRINT_CROSSCHECK_MISSING"
+    ]
+  },
+  "readiness_level": "L0_BLOCKED",
+  "l3_status": "NOT_REACHED",
+  "upstream": {
+    "repo31_crypto": "NOT_VERIFIED",
+    "repo31_gossip": "NOT_VERIFIED",
+    "repo30_checkpoints": "NOT_VERIFIED",
+    "repo29_witnesses": "NOT_VERIFIED",
+    "repo28_identity": "NOT_VERIFIED"
+  },
+  "l3_evidence": {
+    "verified": 0,
+    "required": [
+      "production-crypto-provider",
+      "x509-trust-chain",
+      "revocation",
+      "authenticated-tsa",
+      "trust-ceremony-transcript",
+      "independent-monitor-identities",
+      "fingerprint-publication",
+      "custody-record",
+      "repo30-checkpoints",
+      "repo29-witness-quorum",
+      "repo28-identity-binding"
+    ]
+  },
+  "blockers": [
+    "NO_PRODUCTION_CRYPTO_PROVIDER_TRUST_POLICY_OR_APPROVED_KEY_CUSTODY",
+    "TRUST_CEREMONY_EVIDENCE_MISSING",
+    "NO_INDEPENDENTLY_VERIFIED_PRODUCTION_CERTIFICATE_CHAIN",
+    "NO_AUTHENTICATED_PRODUCTION_REVOCATION",
+    "NO_AUTHENTICATED_PRODUCTION_TSA",
+    "NO_INDEPENDENTLY_VERIFIED_MONITOR_IDENTITIES",
+    "NO_INDEPENDENT_FINGERPRINT_PUBLICATION_OR_CUSTODY_RECORD",
+    "REPO31_REPO30_REPO29_REPO28_PRODUCTION_EVIDENCE_NOT_VERIFIED",
+    "READINESS_L0_BLOCKED",
+    "L3_NOT_REACHED"
+  ],
+  "execution": {
+    "deployment_permitted": false,
+    "deployment_executed": false,
+    "release_executed": false
+  }
+}

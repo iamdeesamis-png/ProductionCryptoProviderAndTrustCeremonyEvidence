@@ -1,0 +1,12 @@
+[req]
+distinguished_name=dn
+x509_extensions=v3_ca
+prompt=no
+[dn]
+CN=Repo32 Synthetic Test Root
+O=NONPRODUCTION TEST FIXTURE
+[v3_ca]
+basicConstraints=critical,CA:TRUE,pathlen:1
+keyUsage=critical,keyCertSign,cRLSign
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid:always

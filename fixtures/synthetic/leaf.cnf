@@ -1,0 +1,12 @@
+[req]
+distinguished_name=dn
+prompt=no
+[dn]
+CN=Repo32 Synthetic Code Signing Leaf
+O=NONPRODUCTION TEST FIXTURE
+[leaf]
+basicConstraints=critical,CA:FALSE
+keyUsage=critical,digitalSignature
+extendedKeyUsage=codeSigning
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid,issuer

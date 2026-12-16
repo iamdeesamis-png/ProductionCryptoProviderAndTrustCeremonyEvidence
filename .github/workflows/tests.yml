@@ -1,0 +1,16 @@
+name: Repo32 offline crypto and trust ceremony tests
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check existing OpenSSL provider
+        run: openssl version -a
+      - name: Generate synthetic-only fixtures
+        run: fixtures/synthetic/generate_fixtures.sh && python3 fixtures/synthetic/create_ceremony.py
+      - name: Compile and test
+        run: python3 -m compileall -q ptce tests && python3 -m unittest discover -s tests -v

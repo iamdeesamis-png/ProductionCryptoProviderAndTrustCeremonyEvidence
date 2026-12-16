@@ -1,0 +1,41 @@
+test_bad_ecdsa_signature_blocked (test_ptce.Repo32Tests.test_bad_ecdsa_signature_blocked) ... ok
+test_bad_ed25519_signature_blocked (test_ptce.Repo32Tests.test_bad_ed25519_signature_blocked) ... ok
+test_bad_rsa_pss_signature_blocked (test_ptce.Repo32Tests.test_bad_rsa_pss_signature_blocked) ... ok
+test_ceremony_custody_missing (test_ptce.Repo32Tests.test_ceremony_custody_missing) ... ok
+test_ceremony_expired_event_blocked (test_ptce.Repo32Tests.test_ceremony_expired_event_blocked) ... ok
+test_ceremony_fingerprint_publication_quorum (test_ptce.Repo32Tests.test_ceremony_fingerprint_publication_quorum) ... ok
+test_ceremony_separation_of_duties (test_ptce.Repo32Tests.test_ceremony_separation_of_duties) ... ok
+test_certificate_fingerprint_available (test_ptce.Repo32Tests.test_certificate_fingerprint_available) ... ok
+test_ecdsa_real_synthetic_signature_verifies (test_ptce.Repo32Tests.test_ecdsa_real_synthetic_signature_verifies) ... ok
+test_ed25519_real_synthetic_signature_verifies (test_ptce.Repo32Tests.test_ed25519_real_synthetic_signature_verifies) ... ok
+test_execution_disabled (test_ptce.Repo32Tests.test_execution_disabled) ... ok
+test_expired_x509_chain_blocked (test_ptce.Repo32Tests.test_expired_x509_chain_blocked) ... ok
+test_forged_ceremony_transcript_blocked (test_ptce.Repo32Tests.test_forged_ceremony_transcript_blocked) ... ok
+test_forged_revocation_blocked (test_ptce.Repo32Tests.test_forged_revocation_blocked) ... ok
+test_fuzz_ceremony_shape_fails_closed (test_ptce.Repo32Tests.test_fuzz_ceremony_shape_fails_closed) ... ok
+test_fuzz_signature_garbage_fails_closed (test_ptce.Repo32Tests.test_fuzz_signature_garbage_fails_closed) ... ok
+test_live_pipeline_blocked_l0 (test_ptce.Repo32Tests.test_live_pipeline_blocked_l0) ... ok
+test_missing_crypto_proof_blocks_acceptance (test_ptce.Repo32Tests.test_missing_crypto_proof_blocks_acceptance) ... ok
+test_monitor_collusion_blocked (test_ptce.Repo32Tests.test_monitor_collusion_blocked) ... ok
+test_monitor_identity_registry_passes_synthetic (test_ptce.Repo32Tests.test_monitor_identity_registry_passes_synthetic) ... ok
+test_production_acceptance_requires_independent_evidence (test_ptce.Repo32Tests.test_production_acceptance_requires_independent_evidence) ... ok
+test_provider_present (test_ptce.Repo32Tests.test_provider_present) ... ok
+test_real_x509_synthetic_chain_validates (test_ptce.Repo32Tests.test_real_x509_synthetic_chain_validates) ... ok
+test_revocation_good_signed_fixture (test_ptce.Repo32Tests.test_revocation_good_signed_fixture) ... ok
+test_revoked_certificate_blocked (test_ptce.Repo32Tests.test_revoked_certificate_blocked) ... ok
+test_rsa_pss_real_synthetic_signature_verifies (test_ptce.Repo32Tests.test_rsa_pss_real_synthetic_signature_verifies) ... ok
+test_stale_revocation_blocked (test_ptce.Repo32Tests.test_stale_revocation_blocked) ... ok
+test_stale_tsa_blocked (test_ptce.Repo32Tests.test_stale_tsa_blocked) ... ok
+test_synthetic_evidence_rejected_for_production (test_ptce.Repo32Tests.test_synthetic_evidence_rejected_for_production) ... ok
+test_tsa_digest_binding_blocked (test_ptce.Repo32Tests.test_tsa_digest_binding_blocked) ... ok
+test_tsa_fresh_signed_fixture (test_ptce.Repo32Tests.test_tsa_fresh_signed_fixture) ... ok
+test_unknown_algorithm_blocked (test_ptce.Repo32Tests.test_unknown_algorithm_blocked) ... ok
+test_unpinned_signer_key_blocked (test_ptce.Repo32Tests.test_unpinned_signer_key_blocked) ... ok
+test_valid_ceremony_transcript (test_ptce.Repo32Tests.test_valid_ceremony_transcript) ... ok
+test_wrong_message_blocked (test_ptce.Repo32Tests.test_wrong_message_blocked) ... ok
+test_x509_chain_break_blocked (test_ptce.Repo32Tests.test_x509_chain_break_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.693s
+
+OK

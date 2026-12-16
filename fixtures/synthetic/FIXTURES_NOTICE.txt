@@ -1,0 +1,1 @@
+Fixtures are synthetic test-only. Never use these keys/certificates for production.

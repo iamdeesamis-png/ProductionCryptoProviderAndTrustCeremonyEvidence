@@ -1,0 +1,11 @@
+[req]
+distinguished_name=dn
+prompt=no
+[dn]
+CN=Repo32 Synthetic Test Intermediate
+O=NONPRODUCTION TEST FIXTURE
+[v3_ca]
+basicConstraints=critical,CA:TRUE,pathlen:0
+keyUsage=critical,keyCertSign,cRLSign
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid,issuer

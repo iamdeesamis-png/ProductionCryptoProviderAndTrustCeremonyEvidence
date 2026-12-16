@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "status": "PASS_SYNTHETIC_CEREMONY",
+  "production_trust_ceremony_verified": false,
+  "roles": [
+    "custodian",
+    "independent_witness",
+    "owner",
+    "security_reviewer"
+  ],
+  "distinct_people": 4,
+  "authenticated_events": 4,
+  "errors": []
+}

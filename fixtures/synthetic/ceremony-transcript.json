@@ -1,0 +1,80 @@
+{
+  "authorized_signers": {
+    "person-custodian": "e999978d10fecf4966ba30d174de1c28a5e7ee122a4ed89b6dd1b2967112a17d",
+    "person-independent_witness": "b885ace484b6ffec34e4be443fcd9b6b14a597a8c5fc2eb47570cd095d3159fb",
+    "person-owner": "003fe3f723f214a78d222b9c6c88a3973b92438a95c9aad67a6f914609e4ec4a",
+    "person-security_reviewer": "ed612a009d75f5a67da02a94c427c60c038cc961f69572d05ec47cecbfaee46d"
+  },
+  "events": [
+    {
+      "action": "synthetic test trust ceremony",
+      "custody_verified": false,
+      "event_id": "synthetic-owner",
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint_publication_channels": [
+        "offline-channel-a",
+        "offline-channel-b"
+      ],
+      "independent": false,
+      "person_id": "person-owner",
+      "review_scope": null,
+      "role": "owner",
+      "signature": {
+        "signature_hex": "69f0aa5052c343ce376f6e7d9276d699fdd9ab034c136a3f81cdc232310198a6ed2f2e8768467678075db8d1b1b9d247119980378ffd9890f2e181e9b26fdf0d"
+      },
+      "timestamp": 1900000000,
+      "verification_key": "/home/fixture/work/ProductionCryptoProviderAndTrustCeremonyEvidence/fixtures/synthetic/ceremony-owner-public.pem"
+    },
+    {
+      "action": "synthetic test trust ceremony",
+      "custody_verified": true,
+      "event_id": "synthetic-custodian",
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint_publication_channels": [],
+      "independent": false,
+      "person_id": "person-custodian",
+      "review_scope": null,
+      "role": "custodian",
+      "signature": {
+        "signature_hex": "2594670c208fc9a883de86fbfe881ba23efb1ecf6bd59246758a31585e190ced70f94aba67c97c9264a7a8c2ab1a301e3b5bc3a0cdc6789526f0a59927fafe00"
+      },
+      "timestamp": 1900000000,
+      "verification_key": "/home/fixture/work/ProductionCryptoProviderAndTrustCeremonyEvidence/fixtures/synthetic/ceremony-custodian-public.pem"
+    },
+    {
+      "action": "synthetic test trust ceremony",
+      "custody_verified": false,
+      "event_id": "synthetic-independent_witness",
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint_publication_channels": [],
+      "independent": true,
+      "person_id": "person-independent_witness",
+      "review_scope": null,
+      "role": "independent_witness",
+      "signature": {
+        "signature_hex": "eeb104921f021834d7df179abe680480fcc7fccd76d759143ff65af7007e22a64bc11c562bca06f1b81511b2ae8d4eee8c5c1c18e04dc662bdfc1aa813057506"
+      },
+      "timestamp": 1900000000,
+      "verification_key": "/home/fixture/work/ProductionCryptoProviderAndTrustCeremonyEvidence/fixtures/synthetic/ceremony-independent_witness-public.pem"
+    },
+    {
+      "action": "synthetic test trust ceremony",
+      "custody_verified": false,
+      "event_id": "synthetic-security_reviewer",
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint_publication_channels": [],
+      "independent": false,
+      "person_id": "person-security_reviewer",
+      "review_scope": "root-key-custody-and-fingerprint",
+      "role": "security_reviewer",
+      "signature": {
+        "signature_hex": "2e50afc376dfeb655fbf96bcde9fcd2d230e892dc68dadd68e2abf2004b7291b49f7028652d3162af2fc23f01f4664822e1dfe7fc617f5c7477cbdaaec024b0e"
+      },
+      "timestamp": 1900000000,
+      "verification_key": "/home/fixture/work/ProductionCryptoProviderAndTrustCeremonyEvidence/fixtures/synthetic/ceremony-security_reviewer-public.pem"
+    }
+  ],
+  "notice": "Synthetic-only demonstration. No production people, keys, custody, fingerprint publication or ceremony.",
+  "schema": "TrustCeremonyTranscript/1",
+  "synthetic": true
+}

@@ -1,0 +1,95 @@
+{
+  "audit": {
+    "entries": 3,
+    "head": "83c00772ea24824bbb95b0471c7575056a7d7c7c03f28aad1afb2c9d9f532322",
+    "valid": true
+  },
+  "bundle_sha256": "e5e73f394240c29f18840c3daaf3a7bff723b917172e41d9e24a4f35c550fb4f",
+  "execution": {
+    "deployment_executed": false,
+    "deployment_permitted": false,
+    "release_executed": false
+  },
+  "live_decision": {
+    "blockers": [
+      "NO_PRODUCTION_CRYPTO_PROVIDER_TRUST_POLICY_OR_APPROVED_KEY_CUSTODY",
+      "TRUST_CEREMONY_EVIDENCE_MISSING",
+      "NO_INDEPENDENTLY_VERIFIED_PRODUCTION_CERTIFICATE_CHAIN",
+      "NO_AUTHENTICATED_PRODUCTION_REVOCATION",
+      "NO_AUTHENTICATED_PRODUCTION_TSA",
+      "NO_INDEPENDENTLY_VERIFIED_MONITOR_IDENTITIES",
+      "NO_INDEPENDENT_FINGERPRINT_PUBLICATION_OR_CUSTODY_RECORD",
+      "REPO31_REPO30_REPO29_REPO28_PRODUCTION_EVIDENCE_NOT_VERIFIED",
+      "READINESS_L0_BLOCKED",
+      "L3_NOT_REACHED"
+    ],
+    "decision": "BLOCK",
+    "execution": {
+      "deployment_executed": false,
+      "deployment_permitted": false,
+      "release_executed": false
+    },
+    "independent_monitor_identity": "NOT_VERIFIED",
+    "l3_evidence": {
+      "required": [
+        "production-crypto-provider",
+        "x509-trust-chain",
+        "revocation",
+        "authenticated-tsa",
+        "trust-ceremony-transcript",
+        "independent-monitor-identities",
+        "fingerprint-publication",
+        "custody-record",
+        "repo30-checkpoints",
+        "repo29-witness-quorum",
+        "repo28-identity-binding"
+      ],
+      "verified": 0
+    },
+    "l3_status": "NOT_REACHED",
+    "production_certificate_chain": "NOT_VERIFIED",
+    "production_crypto_provider": "NOT_VERIFIED_FOR_PRODUCTION",
+    "production_evidence_acceptance": {
+      "accepted": false,
+      "decision": "BLOCK",
+      "errors": [
+        "INDEPENDENT_REVIEW_MISSING",
+        "SOURCE_PROVENANCE_NOT_VERIFIABLE",
+        "CRYPTOGRAPHIC_EVIDENCE_NOT_VERIFIED",
+        "CUSTODY_RECORD_MISSING",
+        "FINGERPRINT_CROSSCHECK_MISSING"
+      ],
+      "production_assurance": false
+    },
+    "production_revocation": "NOT_VERIFIED",
+    "production_tsa": "NOT_VERIFIED",
+    "readiness_level": "L0_BLOCKED",
+    "schema": "ProductionCryptoTrustCeremonyLiveDecision/1",
+    "trust_ceremony_evidence": "MISSING",
+    "upstream": {
+      "repo28_identity": "NOT_VERIFIED",
+      "repo29_witnesses": "NOT_VERIFIED",
+      "repo30_checkpoints": "NOT_VERIFIED",
+      "repo31_crypto": "NOT_VERIFIED",
+      "repo31_gossip": "NOT_VERIFIED"
+    }
+  },
+  "provider_inventory": {
+    "algorithms": {
+      "ECDSA": true,
+      "Ed25519": true,
+      "RSA": true
+    },
+    "available": true,
+    "executable": "/usr/bin/openssl",
+    "providers": "Providers:\n  default\n    name: OpenSSL Default Provider\n    version: 3.5.7\n    status: active\n",
+    "python_crypto_packages": {
+      "cryptography": "NOT_CHECKED_BY_PROVIDER_ADAPTER",
+      "nacl": "NOT_CHECKED_BY_PROVIDER_ADAPTER"
+    },
+    "version": "OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)"
+  },
+  "schema": "ProductionCryptoTrustCeremonyOfflineBundle/1",
+  "synthetic_fixtures_separate": true,
+  "upstream_snapshot": "examples/upstream-manifest-snapshot.json"
+}
